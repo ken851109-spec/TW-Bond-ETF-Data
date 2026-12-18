@@ -1,0 +1,36 @@
+{
+  "collected_at": "2026-12-18T20:08:56+08:00",
+  "trigger": "workflow_dispatch",
+  "cron_utc": "",
+  "mode": "both",
+  "results": {
+    "ytm": {
+      "observation": "2026-12-17",
+      "requested": 96,
+      "fresh": 71,
+      "published": 95,
+      "missing": 1,
+      "incomplete_issuers": {
+        "元大": 1,
+        "國泰": 12,
+        "中信": 10,
+        "兆豐": 1,
+        "匯理": 1
+      }
+    },
+    "units": {
+      "observation": "2026-12-18",
+      "requested": 106,
+      "fresh": 79,
+      "published": 106,
+      "missing": 0,
+      "incomplete_issuers": {
+        "元大": 2,
+        "國泰": 14,
+        "中信": 10,
+        "兆豐": 1
+      }
+    }
+  },
+  "cloudflare_slot": "2026-12-18T12:07:19+00:00"
+}
