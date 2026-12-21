@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T17:38:53+08:00",
+  "collected_at": "2026-12-21T18:08:55+08:00",
   "trigger": "workflow_dispatch",
   "cron_utc": "",
   "mode": "both",
@@ -25,10 +25,10 @@
       "incomplete_issuers": {
         "元大": 2,
         "國泰": 14,
-        "兆豐": 1,
-        "匯理": 1
+        "群益": 1,
+        "兆豐": 1
       }
     }
   },
-  "cloudflare_slot": "2026-12-21T09:37:19+00:00"
+  "cloudflare_slot": "2026-12-21T10:07:19+00:00"
 }
