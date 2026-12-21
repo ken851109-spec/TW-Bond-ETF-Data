@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T16:39:12+08:00",
+  "collected_at": "2026-12-21T17:09:03+08:00",
   "trigger": "workflow_dispatch",
   "cron_utc": "",
   "mode": "both",
@@ -7,13 +7,12 @@
     "ytm": {
       "observation": "2026-12-18",
       "requested": 96,
-      "fresh": 77,
+      "fresh": 81,
       "published": 95,
       "missing": 1,
       "incomplete_issuers": {
         "元大": 1,
         "國泰": 12,
-        "凱基": 4,
         "兆豐": 1,
         "匯理": 1
       }
@@ -21,18 +20,17 @@
     "units": {
       "observation": "2026-12-21",
       "requested": 106,
-      "fresh": 82,
+      "fresh": 83,
       "published": 106,
       "missing": 0,
       "incomplete_issuers": {
-        "元大": 3,
+        "元大": 5,
         "國泰": 14,
-        "凱基": 4,
+        "永豐": 2,
         "兆豐": 1,
-        "富蘭克林": 1,
         "匯理": 1
       }
     }
   },
-  "cloudflare_slot": "2026-12-21T08:37:19+00:00"
+  "cloudflare_slot": "2026-12-21T09:07:19+00:00"
 }
