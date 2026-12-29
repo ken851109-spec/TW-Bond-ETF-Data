@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-29T21:54:55+08:00",
+  "collected_at": "2026-12-29T22:54:08+08:00",
   "trigger": "schedule",
-  "cron_utc": "37 5 * * 1-5",
-  "mode": "ytm",
+  "cron_utc": "7 6-11 * * 1-5",
+  "mode": "both",
   "results": {
     "ytm": {
       "observation": "2026-12-28",
@@ -16,6 +16,17 @@
         "兆豐": 1,
         "野村": 1,
         "匯理": 1
+      }
+    },
+    "units": {
+      "observation": "2026-12-29",
+      "requested": 106,
+      "fresh": 91,
+      "published": 106,
+      "missing": 0,
+      "incomplete_issuers": {
+        "國泰": 14,
+        "兆豐": 1
       }
     }
   }
