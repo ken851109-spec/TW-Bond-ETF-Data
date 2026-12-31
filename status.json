@@ -1,22 +1,38 @@
 {
-  "collected_at": "2026-12-31T21:26:50+08:00",
+  "collected_at": "2026-12-31T22:19:13+08:00",
   "trigger": "schedule",
-  "cron_utc": "37 5 * * 1-5",
-  "mode": "ytm",
+  "cron_utc": "7 6-11 * * 1-5",
+  "mode": "both",
   "results": {
     "ytm": {
       "observation": "2026-12-30",
       "requested": 96,
-      "fresh": 69,
+      "fresh": 68,
       "published": 95,
       "missing": 1,
       "incomplete_issuers": {
         "元大": 1,
         "富邦": 9,
         "國泰": 12,
-        "台新": 3,
+        "台新": 2,
+        "永豐": 2,
         "兆豐": 1,
         "匯理": 1
+      }
+    },
+    "units": {
+      "observation": "2026-12-31",
+      "requested": 106,
+      "fresh": 72,
+      "published": 106,
+      "missing": 0,
+      "incomplete_issuers": {
+        "元大": 3,
+        "富邦": 9,
+        "國泰": 14,
+        "台新": 3,
+        "永豐": 4,
+        "兆豐": 1
       }
     }
   }
